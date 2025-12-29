@@ -1,0 +1,93 @@
+{
+  "user": [
+    {
+      "id": "f8fa",
+      "name": "rahul lohia ",
+      "email": "rahullohia001@gmail.com",
+      "password": "211323425252"
+    },
+    {
+      "id": "e720",
+      "name": "Manav Dhawan",
+      "email": "manavdhawan23@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "4074",
+      "name": "Rahul",
+      "email": "rahul0023@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "a7c8",
+      "name": "Nauty",
+      "email": "nauty23@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "employees": [
+    {
+      "id": "4d4d",
+      "name": "dummy",
+      "email": "dummy@gamil.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "663b",
+      "name": "Dummy 2",
+      "email": "dummy2@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "6b0d",
+      "name": "Dummy 2",
+      "email": "dummy2@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "b883",
+      "name": "Dummy 2",
+      "email": "dummy2@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "3c3d",
+      "name": "Dummy 3",
+      "email": "dummy3@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "1a62",
+      "name": "Dummy 3",
+      "email": "dummy3@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "916a",
+      "name": "Dummy 3",
+      "email": "dummy3@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    },
+    {
+      "id": "22de",
+      "name": "Manav Dhawan",
+      "email": "manavdhawan23@gmail.com",
+      "city": "delhi",
+      "designation": "builder"
+    },
+    {
+      "id": "b333",
+      "name": "Rahul",
+      "email": "rahullohia001@gmail.com",
+      "city": "delhi",
+      "designation": "developer"
+    }
+  ]
+}
